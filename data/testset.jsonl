@@ -1,0 +1,46 @@
+{"id": "g01", "category": "general", "split": "dev", "question": "What is the capital of Japan?", "keywords": ["tokyo"]}
+{"id": "g02", "category": "general", "split": "dev", "question": "How many days are in a leap year?", "keywords": ["366"]}
+{"id": "g03", "category": "general", "split": "test", "question": "What is the chemical symbol for gold?", "keywords": ["au"]}
+{"id": "g04", "category": "general", "split": "dev", "question": "Who wrote the play Romeo and Juliet?", "keywords": ["shakespeare"]}
+{"id": "g05", "category": "general", "split": "dev", "question": "What is 15% of 200?", "keywords": ["30"]}
+{"id": "g06", "category": "general", "split": "dev", "question": "What does CPU stand for?", "keywords": ["central processing unit"]}
+{"id": "g07", "category": "general", "split": "test", "question": "What is the boiling point of water at sea level in Celsius?", "keywords": ["100"]}
+{"id": "g08", "category": "general", "split": "dev", "question": "What is the largest planet in our solar system?", "keywords": ["jupiter"]}
+{"id": "g09", "category": "general", "split": "dev", "question": "How many bits are in a byte?", "keywords": ["8|eight"]}
+{"id": "g10", "category": "general", "split": "dev", "question": "What is 144 / 12?", "keywords": ["12"]}
+{"id": "g11", "category": "general", "split": "test", "question": "Which gas do plants absorb from the air for photosynthesis?", "keywords": ["carbon dioxide|co2|co₂"]}
+{"id": "g12", "category": "general", "split": "dev", "question": "What is the square root of 81?", "keywords": ["9|nine"]}
+{"id": "g13", "category": "general", "split": "dev", "question": "What language is primarily spoken in Brazil?", "keywords": ["portuguese"]}
+{"id": "g14", "category": "general", "split": "test", "question": "What is the freezing point of water in Fahrenheit?", "keywords": ["32"]}
+{"id": "g15", "category": "general", "split": "dev", "question": "What does HTTP stand for?", "keywords": ["hypertext transfer protocol"]}
+{"id": "g16", "category": "general", "split": "test", "question": "Translate 'thank you' into Spanish.", "keywords": ["gracias"]}
+{"id": "d01", "category": "docs", "split": "dev", "question": "How much does the Quillon Cloud Team plan cost per seat per month?", "keywords": ["29"]}
+{"id": "d02", "category": "docs", "split": "dev", "question": "What is the maximum number of seats on the Starter plan?", "keywords": ["5|five"]}
+{"id": "d03", "category": "docs", "split": "test", "question": "What uptime does Quillon Cloud guarantee for Enterprise customers?", "keywords": ["99.95"]}
+{"id": "d04", "category": "docs", "split": "dev", "question": "Within how many days must an SLA service credit be claimed?", "keywords": ["14|fourteen"]}
+{"id": "d05", "category": "docs", "split": "dev", "question": "How long are deleted files kept in the Quillon Cloud trash?", "keywords": ["30|thirty"]}
+{"id": "d06", "category": "docs", "split": "test", "question": "What is the Quillon Cloud API rate limit for the Team plan?", "keywords": ["600"]}
+{"id": "d07", "category": "docs", "split": "dev", "question": "Where are Quillon Cloud's data centers located?", "keywords": ["mumbai", "singapore"]}
+{"id": "d08", "category": "docs", "split": "dev", "question": "How long are backups retained on the Enterprise plan?", "keywords": ["90|ninety"]}
+{"id": "d09", "category": "docs", "split": "test", "question": "What is the full-refund window for Quillon Cloud annual plans?", "keywords": ["30|thirty"]}
+{"id": "d10", "category": "docs", "split": "dev", "question": "What encryption does Quillon Cloud use for data at rest?", "keywords": ["aes-256|aes 256|aes256"]}
+{"id": "d11", "category": "docs", "split": "dev", "question": "Which Quillon Cloud plan includes a dedicated account manager?", "keywords": ["enterprise"]}
+{"id": "d12", "category": "docs", "split": "test", "question": "What discount do students get on Quillon Cloud, and on which plan?", "keywords": ["40", "starter"]}
+{"id": "d13", "category": "docs", "split": "dev", "question": "On which day of the week is Quillon Cloud's scheduled maintenance?", "keywords": ["sunday"]}
+{"id": "d14", "category": "docs", "split": "dev", "question": "What is the first response time for Team plan chat support?", "keywords": ["2 hours|two hours|2-hour|two-hour"]}
+{"id": "d15", "category": "docs", "split": "test", "question": "What is the minimum number of seats for the Enterprise plan?", "keywords": ["20|twenty"]}
+{"id": "d16", "category": "docs", "split": "dev", "question": "How much does extra storage cost on Quillon Cloud?", "keywords": ["4", "100"]}
+{"id": "r01", "category": "reasoning", "split": "dev", "question": "A team of 12 people wants the Quillon Cloud Team plan billed annually. What is their total yearly cost after the annual discount?", "keywords": ["3549.6|3549.60"]}
+{"id": "r02", "category": "reasoning", "split": "dev", "question": "Compare the Team and Enterprise plans for a company with 25 employees: what would each cost per month, and which plan meets a 99.95% uptime requirement?", "keywords": ["725", "1975", "enterprise"]}
+{"id": "r03", "category": "reasoning", "split": "test", "question": "A Team plan customer had 99.5% uptime last month and pays $1,450 per month. How much service credit are they owed?", "keywords": ["145|145.00"]}
+{"id": "r04", "category": "reasoning", "split": "dev", "question": "An Enterprise customer's monthly fee is $3,950 and uptime was 94.2%. Which credit percentage applies and what is the credit worth?", "keywords": ["50", "1975|1975.00"]}
+{"id": "r05", "category": "reasoning", "split": "dev", "question": "A Starter customer with 4 seats adds 300 GB of extra storage. What is their total monthly bill?", "keywords": ["60|60.00"]}
+{"id": "r06", "category": "reasoning", "split": "test", "question": "A student with a valid .ac.in email buys 1 Starter seat billed annually. Applying the student discount and then the annual discount, how much do they pay per year?", "keywords": ["73.44"]}
+{"id": "r07", "category": "reasoning", "split": "dev", "question": "Our company needs 1,000 API requests per minute. Which is the cheapest Quillon Cloud plan that supports this, and why?", "keywords": ["enterprise"]}
+{"id": "r08", "category": "reasoning", "split": "dev", "question": "A Team plan customer deleted a file 40 days ago. Can it still be restored from the trash or from backups? Explain.", "keywords": ["30", "35"]}
+{"id": "r09", "category": "reasoning", "split": "test", "question": "Explain why a company with 30 users that needs phone support at 3 AM should choose Enterprise over Team, and give the monthly price difference.", "keywords": ["enterprise", "1500|1500.00"]}
+{"id": "r10", "category": "reasoning", "split": "dev", "question": "A P1 incident starts at 03:10 for an Enterprise customer. By what time should they receive a first response?", "keywords": ["03:25|3:25"]}
+{"id": "r11", "category": "reasoning", "split": "dev", "question": "A company on the monthly Team plan cancels 10 days after its first payment. Is it eligible for a refund? Explain.", "keywords": ["7|seven"]}
+{"id": "r12", "category": "reasoning", "split": "test", "question": "Step by step: what is 17 * 23 + 456 / 8?", "keywords": ["448"]}
+{"id": "r13", "category": "reasoning", "split": "dev", "question": "A train travels 180 km in 2.5 hours, then 120 km in 1.5 hours. What is its average speed for the whole trip?", "keywords": ["75"]}
+{"id": "r14", "category": "reasoning", "split": "test", "question": "If all bloops are razzies and all razzies are lazzies, are all bloops definitely lazzies? Explain why.", "keywords": ["yes"]}

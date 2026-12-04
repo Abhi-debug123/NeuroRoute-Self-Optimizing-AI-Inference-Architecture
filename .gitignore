@@ -1,0 +1,17 @@
+# Secrets — never commit your API key
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated at runtime
+.chroma/
+logs/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
